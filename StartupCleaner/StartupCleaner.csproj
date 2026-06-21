@@ -1,0 +1,24 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UseWPF>true</UseWPF>
+    <AssemblyName>StartupSentinel</AssemblyName>
+    <RootNamespace>StartupCleaner</RootNamespace>
+    <Product>Startup Sentinel</Product>
+    <Description>Safe Windows startup entry manager with backup and restore.</Description>
+    <ApplicationIcon>Assets\AppIcon.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Remove="Assets\AppIcon.ico" />
+    <Resource Include="Assets\AppIcon.ico" />
+    <Resource Include="Assets\AppIcon.png" />
+    <Resource Include="Assets\AppIcon_64.png" />
+    <Resource Include="Assets\AppIcon_32.png" />
+  </ItemGroup>
+
+</Project>
